@@ -1,0 +1,20 @@
+NEGRO          = "#0D0D0D"
+GRIS_OSCURO    = "#1C1C1C"
+GRIS_MEDIO     = "#2E2E2E"
+GRIS_CLARO     = "#4A4A4A"
+GRIS_TEXTO     = "#9E9E9E"
+
+NARANJA_FUEGO  = "#FF6B00"
+NARANJA_SUAVE  = "#FF9A3C"
+AMARILLO       = "#FFD166"
+ROJO_VIVO      = "#E63946"
+ROJO_OSCURO    = "#9B1D20"
+
+BLANCO         = "#F5F5F5"
+BLANCO_APAGADO = "#CCCCCC"
+
+FUENTE_TITULO  = ("Segoe UI", 18, "bold")
+FUENTE_SUBTIT  = ("Segoe UI", 12, "bold")
+FUENTE_NORMAL  = ("Segoe UI", 11)
+FUENTE_PEQUEÑA = ("Segoe UI", 9)
+FUENTE_ESTREL  = ("Segoe UI", 13, "bold")
